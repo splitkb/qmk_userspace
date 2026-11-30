@@ -2,203 +2,59 @@
     "userspace_version": "1.1",
     "build_targets": [
         [
-            "splitkb/kyria/rev3",
-            "vial_hlc",
-            {
-                "HLC_TFT_DISPLAY": "1",
-                "TARGET": "splitkb_kyria_rev3_vial_hlc_display"
-            }
-        ],
-        [
-            "splitkb/kyria/rev3",
-            "vial_hlc",
-            {
-                "HLC_ENCODER": "1",
-                "TARGET": "splitkb_kyria_rev3_vial_hlc_encoder"
-            }
-        ],
-        [
-            "splitkb/kyria/rev3",
-            "vial_hlc",
-            {
-                "HLC_ENCODER_REV2": "1",
-                "TARGET": "splitkb_kyria_rev3_vial_hlc_encoder_rev2"
-            }
-        ],
-        [
-            "splitkb/kyria/rev3",
-            "vial_hlc",
-            {
-                "HLC_CIRQUE_TRACKPAD": "1",
-                "TARGET": "splitkb_kyria_rev3_vial_hlc_cirque_trackpad"
-            }
-        ],
-        [
-            "splitkb/kyria/rev3",
-            "vial_hlc",
-            {
-                "HLC_NONE": "1",
-                "TARGET": "splitkb_kyria_rev3_vial_hlc"
-            }
-        ],
-        [
-            "splitkb/aurora/corne/rev1",
-            "vial_hlc",
-            {
-                "HLC_TFT_DISPLAY": "1",
-                "TARGET": "splitkb_aurora_corne_vial_hlc_display"
-            }
-        ],
-        [
-            "splitkb/aurora/corne/rev1",
-            "vial_hlc",
-            {
-                "HLC_ENCODER": "1",
-                "TARGET": "splitkb_aurora_corne_vial_hlc_encoder"
-            }
-        ],
-        [
-            "splitkb/aurora/corne/rev1",
-            "vial_hlc",
-            {
-                "HLC_ENCODER_REV2": "1",
-                "TARGET": "splitkb_aurora_corne_vial_hlc_encoder_rev2"
-            }
-        ],
-        [
-            "splitkb/aurora/corne/rev1",
-            "vial_hlc",
-            {
-                "HLC_CIRQUE_TRACKPAD": "1",
-                "TARGET": "splitkb_aurora_corne_vial_hlc_cirque_trackpad"
-            }
-        ],
-        [
-            "splitkb/aurora/corne/rev1",
-            "vial_hlc",
-            {
-                "HLC_NONE": "1",
-                "TARGET": "splitkb_aurora_corne_vial_hlc"
-            }
-        ],
-        [
-            "splitkb/aurora/sweep/rev1",
-            "vial_hlc",
-            {
-                "HLC_TFT_DISPLAY": "1",
-                "TARGET": "splitkb_aurora_sweep_vial_hlc_display"
-            }
-        ],
-        [
-            "splitkb/aurora/sweep/rev1",
-            "vial_hlc",
-            {
-                "HLC_ENCODER": "1",
-                "TARGET": "splitkb_aurora_sweep_vial_hlc_encoder"
-            }
-        ],
-        [
-            "splitkb/aurora/sweep/rev1",
-            "vial_hlc",
-            {
-                "HLC_ENCODER_REV2": "1",
-                "TARGET": "splitkb_aurora_sweep_vial_hlc_encoder_rev2"
-            }
-        ],
-        [
-            "splitkb/aurora/sweep/rev1",
-            "vial_hlc",
-            {
-                "HLC_CIRQUE_TRACKPAD": "1",
-                "TARGET": "splitkb_aurora_sweep_vial_hlc_cirque_trackpad"
-            }
-        ],
-        [
-            "splitkb/aurora/sweep/rev1",
-            "vial_hlc",
-            {
-                "HLC_NONE": "1",
-                "TARGET": "splitkb_aurora_sweep_vial_hlc"
-            }
-        ],
-        [
-            "splitkb/aurora/lily58/rev1",
-            "vial_hlc",
-            {
-                "HLC_TFT_DISPLAY": "1",
-                "TARGET": "splitkb_aurora_lily58_vial_hlc_display"
-            }
-        ],
-        [
-            "splitkb/aurora/lily58/rev1",
-            "vial_hlc",
-            {
-                "HLC_ENCODER": "1",
-                "TARGET": "splitkb_aurora_lily58_vial_hlc_encoder"
-            }
-        ],
-        [
-            "splitkb/aurora/lily58/rev1",
-            "vial_hlc",
-            {
-                "HLC_ENCODER_REV2": "1",
-                "TARGET": "splitkb_aurora_lily58_vial_hlc_encoder_rev2"
-            }
-        ],
-        [
-            "splitkb/aurora/lily58/rev1",
-            "vial_hlc",
-            {
-                "HLC_CIRQUE_TRACKPAD": "1",
-                "TARGET": "splitkb_aurora_lily58_vial_hlc_cirque_trackpad"
-            }
-        ],
-        [
-            "splitkb/aurora/lily58/rev1",
-            "vial_hlc",
-            {
-                "HLC_NONE": "1",
-                "TARGET": "splitkb_aurora_lily58_vial_hlc"
-            }
-        ],
-        [
-            "splitkb/halcyon/kyria/rev4",
+            "splitkb/halcyon/corne/rev2",
             "vial_hlc_legacy",
             {
                 "HLC_TFT_DISPLAY": "1",
-                "TARGET": "splitkb_halcyon_kyria_rev4_vial_hlc_display"
+                "TARGET": "splitkb_halcyon_corne_rev2_vial_hlc_display"
             }
         ],
         [
-            "splitkb/halcyon/kyria/rev4",
+            "splitkb/halcyon/corne/rev2",
             "vial_hlc_legacy",
             {
                 "HLC_ENCODER": "1",
-                "TARGET": "splitkb_halcyon_kyria_rev4_vial_hlc_encoder"
+                "TARGET": "splitkb_halcyon_corne_rev2_vial_hlc_encoder"
             }
         ],
         [
-            "splitkb/halcyon/kyria/rev4",
+            "splitkb/halcyon/corne/rev2",
             "vial_hlc_legacy",
             {
                 "HLC_ENCODER_REV2": "1",
-                "TARGET": "splitkb_halcyon_kyria_rev4_vial_hlc_encoder_rev2"
+                "TARGET": "splitkb_halcyon_corne_rev2_vial_hlc_encoder_rev2"
             }
         ],
         [
-            "splitkb/halcyon/kyria/rev4",
+            "splitkb/halcyon/corne/rev2",
             "vial_hlc_legacy",
             {
                 "HLC_CIRQUE_TRACKPAD": "1",
-                "TARGET": "splitkb_halcyon_kyria_rev4_vial_hlc_cirque_trackpad"
+                "TARGET": "splitkb_halcyon_corne_rev2_vial_hlc_cirque_trackpad"
             }
         ],
         [
-            "splitkb/halcyon/kyria/rev4",
+            "splitkb/halcyon/corne/rev2",
+            "vial_hlc_legacy",
+            {
+                "HLC_2SWITCH": "1",
+                "TARGET": "splitkb_halcyon_corne_rev2_vial_hlc_2switch"
+            }
+        ],
+        [
+            "splitkb/halcyon/corne/rev2",
+            "vial_hlc_legacy",
+            {
+                "HLC_TRACKPOINT": "1",
+                "TARGET": "splitkb_halcyon_corne_rev2_vial_hlc_trackpoint"
+            }
+        ],
+        [
+            "splitkb/halcyon/corne/rev2",
             "vial_hlc_legacy",
             {
                 "HLC_NONE": "1",
-                "TARGET": "splitkb_halcyon_kyria_rev4_vial_hlc"
+                "TARGET": "splitkb_halcyon_corne_rev2_vial_hlc"
             }
         ],
         [
@@ -237,88 +93,24 @@
             "splitkb/halcyon/elora/rev2",
             "vial_hlc_legacy",
             {
+                "HLC_2SWITCH": "1",
+                "TARGET": "splitkb_halcyon_elora_rev2_vial_hlc_2switch"
+            }
+        ],
+        [
+            "splitkb/halcyon/elora/rev2",
+            "vial_hlc_legacy",
+            {
+                "HLC_TRACKPOINT": "1",
+                "TARGET": "splitkb_halcyon_elora_rev2_vial_hlc_trackpoint"
+            }
+        ],
+        [
+            "splitkb/halcyon/elora/rev2",
+            "vial_hlc_legacy",
+            {
                 "HLC_NONE": "1",
                 "TARGET": "splitkb_halcyon_elora_rev2_vial_hlc"
-            }
-        ],
-        [
-            "splitkb/halcyon/corne/rev2",
-            "vial_hlc_legacy",
-            {
-                "HLC_TFT_DISPLAY": "1",
-                "TARGET": "splitkb_halcyon_corne_rev2_vial_hlc_display"
-            }
-        ],
-        [
-            "splitkb/halcyon/corne/rev2",
-            "vial_hlc_legacy",
-            {
-                "HLC_ENCODER": "1",
-                "TARGET": "splitkb_halcyon_corne_rev2_vial_hlc_encoder"
-            }
-        ],
-        [
-            "splitkb/halcyon/corne/rev2",
-            "vial_hlc_legacy",
-            {
-                "HLC_ENCODER_REV2": "1",
-                "TARGET": "splitkb_halcyon_corne_rev2_vial_hlc_encoder_rev2"
-            }
-        ],
-        [
-            "splitkb/halcyon/corne/rev2",
-            "vial_hlc_legacy",
-            {
-                "HLC_CIRQUE_TRACKPAD": "1",
-                "TARGET": "splitkb_halcyon_corne_rev2_vial_hlc_cirque_trackpad"
-            }
-        ],
-        [
-            "splitkb/halcyon/corne/rev2",
-            "vial_hlc_legacy",
-            {
-                "HLC_NONE": "1",
-                "TARGET": "splitkb_halcyon_corne_rev2_vial_hlc"
-            }
-        ],
-        [
-            "splitkb/halcyon/lily58/rev2",
-            "vial_hlc_legacy",
-            {
-                "HLC_TFT_DISPLAY": "1",
-                "TARGET": "splitkb_halcyon_lily58_rev2_vial_hlc_display"
-            }
-        ],
-        [
-            "splitkb/halcyon/lily58/rev2",
-            "vial_hlc_legacy",
-            {
-                "HLC_ENCODER": "1",
-                "TARGET": "splitkb_halcyon_lily58_rev2_vial_hlc_encoder"
-            }
-        ],
-        [
-            "splitkb/halcyon/lily58/rev2",
-            "vial_hlc_legacy",
-            {
-                "HLC_ENCODER_REV2": "1",
-                "TARGET": "splitkb_halcyon_lily58_rev2_vial_hlc_encoder_rev2"
-            }
-        ],
-        [
-            "splitkb/halcyon/lily58/rev2",
-            "vial_hlc_legacy",
-            {
-                "HLC_CIRQUE_TRACKPAD": "1",
-                "TARGET": "splitkb_halcyon_lily58_rev2_vial_hlc_cirque_trackpad"
-            }
-        ],
-        [
-            "splitkb/halcyon/lily58/rev2",
-            "vial_hlc_legacy",
-            {
-                "HLC_NONE": "1",
-                "TARGET": "splitkb_halcyon_lily58_rev2_vial_hlc"
             }
         ],
         [
@@ -357,88 +149,136 @@
             "splitkb/halcyon/ferris/rev1",
             "vial_hlc_legacy",
             {
+                "HLC_2SWITCH": "1",
+                "TARGET": "splitkb_halcyon_ferris_rev1_vial_hlc_2switch"
+            }
+        ],
+        [
+            "splitkb/halcyon/ferris/rev1",
+            "vial_hlc_legacy",
+            {
+                "HLC_TRACKPOINT": "1",
+                "TARGET": "splitkb_halcyon_ferris_rev1_vial_hlc_trackpoint"
+            }
+        ],
+        [
+            "splitkb/halcyon/ferris/rev1",
+            "vial_hlc_legacy",
+            {
                 "HLC_NONE": "1",
                 "TARGET": "splitkb_halcyon_ferris_rev1_vial_hlc"
             }
         ],
         [
-            "splitkb/aurora/sofle_v2/rev1",
-            "vial_hlc",
+            "splitkb/halcyon/kyria/rev4",
+            "vial_hlc_legacy",
             {
                 "HLC_TFT_DISPLAY": "1",
-                "TARGET": "splitkb_aurora_sofle_v2_rev1_vial_hlc_display"
+                "TARGET": "splitkb_halcyon_kyria_rev4_vial_hlc_display"
             }
         ],
         [
-            "splitkb/aurora/sofle_v2/rev1",
-            "vial_hlc",
+            "splitkb/halcyon/kyria/rev4",
+            "vial_hlc_legacy",
             {
                 "HLC_ENCODER": "1",
-                "TARGET": "splitkb_aurora_sofle_v2_rev1_vial_hlc_encoder"
+                "TARGET": "splitkb_halcyon_kyria_rev4_vial_hlc_encoder"
             }
         ],
         [
-            "splitkb/aurora/sofle_v2/rev1",
-            "vial_hlc",
+            "splitkb/halcyon/kyria/rev4",
+            "vial_hlc_legacy",
             {
                 "HLC_ENCODER_REV2": "1",
-                "TARGET": "splitkb_aurora_sofle_v2_rev1_vial_hlc_encoder_rev2"
+                "TARGET": "splitkb_halcyon_kyria_rev4_vial_hlc_encoder_rev2"
             }
         ],
         [
-            "splitkb/aurora/sofle_v2/rev1",
-            "vial_hlc",
+            "splitkb/halcyon/kyria/rev4",
+            "vial_hlc_legacy",
             {
                 "HLC_CIRQUE_TRACKPAD": "1",
-                "TARGET": "splitkb_aurora_sofle_v2_rev1_vial_hlc_cirque_trackpad"
+                "TARGET": "splitkb_halcyon_kyria_rev4_vial_hlc_cirque_trackpad"
             }
         ],
         [
-            "splitkb/aurora/sofle_v2/rev1",
-            "vial_hlc",
+            "splitkb/halcyon/kyria/rev4",
+            "vial_hlc_legacy",
+            {
+                "HLC_2SWITCH": "1",
+                "TARGET": "splitkb_halcyon_kyria_rev4_vial_hlc_2switch"
+            }
+        ],
+        [
+            "splitkb/halcyon/kyria/rev4",
+            "vial_hlc_legacy",
+            {
+                "HLC_TRACKPOINT": "1",
+                "TARGET": "splitkb_halcyon_kyria_rev4_vial_hlc_trackpoint"
+            }
+        ],
+        [
+            "splitkb/halcyon/kyria/rev4",
+            "vial_hlc_legacy",
             {
                 "HLC_NONE": "1",
-                "TARGET": "splitkb_aurora_sofle_v2_rev1_vial_hlc"
+                "TARGET": "splitkb_halcyon_kyria_rev4_vial_hlc"
             }
         ],
         [
-            "splitkb/aurora/helix/rev1",
-            "vial_hlc",
+            "splitkb/halcyon/lily58/rev2",
+            "vial_hlc_legacy",
             {
                 "HLC_TFT_DISPLAY": "1",
-                "TARGET": "splitkb_aurora_helix_rev1_vial_hlc_display"
+                "TARGET": "splitkb_halcyon_lily58_rev2_vial_hlc_display"
             }
         ],
         [
-            "splitkb/aurora/helix/rev1",
-            "vial_hlc",
+            "splitkb/halcyon/lily58/rev2",
+            "vial_hlc_legacy",
             {
                 "HLC_ENCODER": "1",
-                "TARGET": "splitkb_aurora_helix_rev1_vial_hlc_encoder"
+                "TARGET": "splitkb_halcyon_lily58_rev2_vial_hlc_encoder"
             }
         ],
         [
-            "splitkb/aurora/helix/rev1",
-            "vial_hlc",
+            "splitkb/halcyon/lily58/rev2",
+            "vial_hlc_legacy",
             {
                 "HLC_ENCODER_REV2": "1",
-                "TARGET": "splitkb_aurora_helix_rev1_vial_hlc_encoder_rev2"
+                "TARGET": "splitkb_halcyon_lily58_rev2_vial_hlc_encoder_rev2"
             }
         ],
         [
-            "splitkb/aurora/helix/rev1",
-            "vial_hlc",
+            "splitkb/halcyon/lily58/rev2",
+            "vial_hlc_legacy",
             {
                 "HLC_CIRQUE_TRACKPAD": "1",
-                "TARGET": "splitkb_aurora_helix_rev1_vial_hlc_cirque_trackpad"
+                "TARGET": "splitkb_halcyon_lily58_rev2_vial_hlc_cirque_trackpad"
             }
         ],
         [
-            "splitkb/aurora/helix/rev1",
-            "vial_hlc",
+            "splitkb/halcyon/lily58/rev2",
+            "vial_hlc_legacy",
+            {
+                "HLC_2SWITCH": "1",
+                "TARGET": "splitkb_halcyon_lily58_rev2_vial_hlc_2switch"
+            }
+        ],
+        [
+            "splitkb/halcyon/lily58/rev2",
+            "vial_hlc_legacy",
+            {
+                "HLC_TRACKPOINT": "1",
+                "TARGET": "splitkb_halcyon_lily58_rev2_vial_hlc_trackpoint"
+            }
+        ],
+        [
+            "splitkb/halcyon/lily58/rev2",
+            "vial_hlc_legacy",
             {
                 "HLC_NONE": "1",
-                "TARGET": "splitkb_aurora_helix_rev1_vial_hlc"
+                "TARGET": "splitkb_halcyon_lily58_rev2_vial_hlc"
             }
         ],
         [
@@ -477,8 +317,360 @@
             "splitkb/halcyon/sofle_v2/rev2",
             "vial_hlc",
             {
+                "HLC_2SWITCH": "1",
+                "TARGET": "splitkb_halcyon_sofle_v2_rev2_vial_hlc_2switch"
+            }
+        ],
+        [
+            "splitkb/halcyon/sofle_v2/rev2",
+            "vial_hlc",
+            {
+                "HLC_TRACKPOINT": "1",
+                "TARGET": "splitkb_halcyon_sofle_v2_rev2_vial_hlc_trackpoint"
+            }
+        ],
+        [
+            "splitkb/halcyon/sofle_v2/rev2",
+            "vial_hlc",
+            {
                 "HLC_NONE": "1",
                 "TARGET": "splitkb_halcyon_sofle_v2_rev2_vial_hlc"
+            }
+        ],
+        [
+            "splitkb/aurora/corne/rev1",
+            "vial_hlc",
+            {
+                "HLC_TFT_DISPLAY": "1",
+                "TARGET": "splitkb_aurora_corne_vial_hlc_display"
+            }
+        ],
+        [
+            "splitkb/aurora/corne/rev1",
+            "vial_hlc",
+            {
+                "HLC_ENCODER": "1",
+                "TARGET": "splitkb_aurora_corne_vial_hlc_encoder"
+            }
+        ],
+        [
+            "splitkb/aurora/corne/rev1",
+            "vial_hlc",
+            {
+                "HLC_ENCODER_REV2": "1",
+                "TARGET": "splitkb_aurora_corne_vial_hlc_encoder_rev2"
+            }
+        ],
+        [
+            "splitkb/aurora/corne/rev1",
+            "vial_hlc",
+            {
+                "HLC_CIRQUE_TRACKPAD": "1",
+                "TARGET": "splitkb_aurora_corne_vial_hlc_cirque_trackpad"
+            }
+        ],
+        [
+            "splitkb/aurora/corne/rev1",
+            "vial_hlc",
+            {
+                "HLC_2SWITCH": "1",
+                "TARGET": "splitkb_aurora_corne_vial_hlc_2switch"
+            }
+        ],
+        [
+            "splitkb/aurora/corne/rev1",
+            "vial_hlc",
+            {
+                "HLC_TRACKPOINT": "1",
+                "TARGET": "splitkb_aurora_corne_vial_hlc_trackpoint"
+            }
+        ],
+        [
+            "splitkb/aurora/corne/rev1",
+            "vial_hlc",
+            {
+                "HLC_NONE": "1",
+                "TARGET": "splitkb_aurora_corne_vial_hlc"
+            }
+        ],
+        [
+            "splitkb/aurora/helix/rev1",
+            "vial_hlc",
+            {
+                "HLC_TFT_DISPLAY": "1",
+                "TARGET": "splitkb_aurora_helix_rev1_vial_hlc_display"
+            }
+        ],
+        [
+            "splitkb/aurora/helix/rev1",
+            "vial_hlc",
+            {
+                "HLC_ENCODER": "1",
+                "TARGET": "splitkb_aurora_helix_rev1_vial_hlc_encoder"
+            }
+        ],
+        [
+            "splitkb/aurora/helix/rev1",
+            "vial_hlc",
+            {
+                "HLC_ENCODER_REV2": "1",
+                "TARGET": "splitkb_aurora_helix_rev1_vial_hlc_encoder_rev2"
+            }
+        ],
+        [
+            "splitkb/aurora/helix/rev1",
+            "vial_hlc",
+            {
+                "HLC_CIRQUE_TRACKPAD": "1",
+                "TARGET": "splitkb_aurora_helix_rev1_vial_hlc_cirque_trackpad"
+            }
+        ],
+        [
+            "splitkb/aurora/helix/rev1",
+            "vial_hlc",
+            {
+                "HLC_2SWITCH": "1",
+                "TARGET": "splitkb_aurora_helix_rev1_vial_hlc_2switch"
+            }
+        ],
+        [
+            "splitkb/aurora/helix/rev1",
+            "vial_hlc",
+            {
+                "HLC_TRACKPOINT": "1",
+                "TARGET": "splitkb_aurora_helix_rev1_vial_hlc_trackpoint"
+            }
+        ],
+        [
+            "splitkb/aurora/helix/rev1",
+            "vial_hlc",
+            {
+                "HLC_NONE": "1",
+                "TARGET": "splitkb_aurora_helix_rev1_vial_hlc"
+            }
+        ],
+        [
+            "splitkb/aurora/lily58/rev1",
+            "vial_hlc",
+            {
+                "HLC_TFT_DISPLAY": "1",
+                "TARGET": "splitkb_aurora_lily58_vial_hlc_display"
+            }
+        ],
+        [
+            "splitkb/aurora/lily58/rev1",
+            "vial_hlc",
+            {
+                "HLC_ENCODER": "1",
+                "TARGET": "splitkb_aurora_lily58_vial_hlc_encoder"
+            }
+        ],
+        [
+            "splitkb/aurora/lily58/rev1",
+            "vial_hlc",
+            {
+                "HLC_ENCODER_REV2": "1",
+                "TARGET": "splitkb_aurora_lily58_vial_hlc_encoder_rev2"
+            }
+        ],
+        [
+            "splitkb/aurora/lily58/rev1",
+            "vial_hlc",
+            {
+                "HLC_CIRQUE_TRACKPAD": "1",
+                "TARGET": "splitkb_aurora_lily58_vial_hlc_cirque_trackpad"
+            }
+        ],
+        [
+            "splitkb/aurora/lily58/rev1",
+            "vial_hlc",
+            {
+                "HLC_2SWITCH": "1",
+                "TARGET": "splitkb_aurora_lily58_vial_hlc_2switch"
+            }
+        ],
+        [
+            "splitkb/aurora/lily58/rev1",
+            "vial_hlc",
+            {
+                "HLC_TRACKPOINT": "1",
+                "TARGET": "splitkb_aurora_lily58_vial_hlc_trackpoint"
+            }
+        ],
+        [
+            "splitkb/aurora/lily58/rev1",
+            "vial_hlc",
+            {
+                "HLC_NONE": "1",
+                "TARGET": "splitkb_aurora_lily58_vial_hlc"
+            }
+        ],
+        [
+            "splitkb/aurora/sofle_v2/rev1",
+            "vial_hlc",
+            {
+                "HLC_TFT_DISPLAY": "1",
+                "TARGET": "splitkb_aurora_sofle_v2_rev1_vial_hlc_display"
+            }
+        ],
+        [
+            "splitkb/aurora/sofle_v2/rev1",
+            "vial_hlc",
+            {
+                "HLC_ENCODER": "1",
+                "TARGET": "splitkb_aurora_sofle_v2_rev1_vial_hlc_encoder"
+            }
+        ],
+        [
+            "splitkb/aurora/sofle_v2/rev1",
+            "vial_hlc",
+            {
+                "HLC_ENCODER_REV2": "1",
+                "TARGET": "splitkb_aurora_sofle_v2_rev1_vial_hlc_encoder_rev2"
+            }
+        ],
+        [
+            "splitkb/aurora/sofle_v2/rev1",
+            "vial_hlc",
+            {
+                "HLC_CIRQUE_TRACKPAD": "1",
+                "TARGET": "splitkb_aurora_sofle_v2_rev1_vial_hlc_cirque_trackpad"
+            }
+        ],
+        [
+            "splitkb/aurora/sofle_v2/rev1",
+            "vial_hlc",
+            {
+                "HLC_2SWITCH": "1",
+                "TARGET": "splitkb_aurora_sofle_v2_rev1_vial_hlc_2switch"
+            }
+        ],
+        [
+            "splitkb/aurora/sofle_v2/rev1",
+            "vial_hlc",
+            {
+                "HLC_TRACKPOINT": "1",
+                "TARGET": "splitkb_aurora_sofle_v2_rev1_vial_hlc_trackpoint"
+            }
+        ],
+        [
+            "splitkb/aurora/sofle_v2/rev1",
+            "vial_hlc",
+            {
+                "HLC_NONE": "1",
+                "TARGET": "splitkb_aurora_sofle_v2_rev1_vial_hlc"
+            }
+        ],
+        [
+            "splitkb/aurora/sweep/rev1",
+            "vial_hlc",
+            {
+                "HLC_TFT_DISPLAY": "1",
+                "TARGET": "splitkb_aurora_sweep_vial_hlc_display"
+            }
+        ],
+        [
+            "splitkb/aurora/sweep/rev1",
+            "vial_hlc",
+            {
+                "HLC_ENCODER": "1",
+                "TARGET": "splitkb_aurora_sweep_vial_hlc_encoder"
+            }
+        ],
+        [
+            "splitkb/aurora/sweep/rev1",
+            "vial_hlc",
+            {
+                "HLC_ENCODER_REV2": "1",
+                "TARGET": "splitkb_aurora_sweep_vial_hlc_encoder_rev2"
+            }
+        ],
+        [
+            "splitkb/aurora/sweep/rev1",
+            "vial_hlc",
+            {
+                "HLC_CIRQUE_TRACKPAD": "1",
+                "TARGET": "splitkb_aurora_sweep_vial_hlc_cirque_trackpad"
+            }
+        ],
+        [
+            "splitkb/aurora/sweep/rev1",
+            "vial_hlc",
+            {
+                "HLC_2SWITCH": "1",
+                "TARGET": "splitkb_aurora_sweep_vial_hlc_2switch"
+            }
+        ],
+        [
+            "splitkb/aurora/sweep/rev1",
+            "vial_hlc",
+            {
+                "HLC_TRACKPOINT": "1",
+                "TARGET": "splitkb_aurora_sweep_vial_hlc_trackpoint"
+            }
+        ],
+        [
+            "splitkb/aurora/sweep/rev1",
+            "vial_hlc",
+            {
+                "HLC_NONE": "1",
+                "TARGET": "splitkb_aurora_sweep_vial_hlc"
+            }
+        ],
+        [
+            "splitkb/kyria/rev3",
+            "vial_hlc",
+            {
+                "HLC_TFT_DISPLAY": "1",
+                "TARGET": "splitkb_kyria_rev3_vial_hlc_display"
+            }
+        ],
+        [
+            "splitkb/kyria/rev3",
+            "vial_hlc",
+            {
+                "HLC_ENCODER": "1",
+                "TARGET": "splitkb_kyria_rev3_vial_hlc_encoder"
+            }
+        ],
+        [
+            "splitkb/kyria/rev3",
+            "vial_hlc",
+            {
+                "HLC_ENCODER_REV2": "1",
+                "TARGET": "splitkb_kyria_rev3_vial_hlc_encoder_rev2"
+            }
+        ],
+        [
+            "splitkb/kyria/rev3",
+            "vial_hlc",
+            {
+                "HLC_CIRQUE_TRACKPAD": "1",
+                "TARGET": "splitkb_kyria_rev3_vial_hlc_cirque_trackpad"
+            }
+        ],
+        [
+            "splitkb/kyria/rev3",
+            "vial_hlc",
+            {
+                "HLC_2SWITCH": "1",
+                "TARGET": "splitkb_kyria_rev3_vial_hlc_2switch"
+            }
+        ],
+        [
+            "splitkb/kyria/rev3",
+            "vial_hlc",
+            {
+                "HLC_TRACKPOINT": "1",
+                "TARGET": "splitkb_kyria_rev3_vial_hlc_trackpoint"
+            }
+        ],
+        [
+            "splitkb/kyria/rev3",
+            "vial_hlc",
+            {
+                "HLC_NONE": "1",
+                "TARGET": "splitkb_kyria_rev3_vial_hlc"
             }
         ]
     ]

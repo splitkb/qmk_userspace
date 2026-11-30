@@ -14,6 +14,8 @@
 #undef SPLIT_OLED_ENABLE
 #define SPLIT_ACTIVITY_ENABLE
 
+#define PS2_PIO_USE_PIO1
+
 #if defined(RGB_MATRIX_ENABLE)
 #    define RGB_MATRIX_SLEEP      // turn off effects when suspended
 #    define RGB_MATRIX_KEYPRESSES // React to keypresses
