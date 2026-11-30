@@ -10,6 +10,11 @@
 #define SPLIT_POINTING_ENABLE
 #define POINTING_DEVICE_COMBINED
 
+// Both halves must read their pointing device at the same rate, otherwise reports from the
+// other half get lost. The Cirque driver defaults to 10 ms and the custom driver to 1 ms.
+// 10 ms also matches the 100 Hz rate the TrackPoint sends its packets at.
+#define POINTING_DEVICE_TASK_THROTTLE_MS 10
+
 #define HLC_BACKLIGHT_TIMEOUT 120000
 
 #define BACKLIGHT_PWM_DRIVER PWMD5
@@ -17,7 +22,6 @@
 #define BACKLIGHT_PWM_CHANNEL RP2040_PWM_CHANNEL_B
 
 #define BACKLIGHT_PIN 2          // NOT CONNECTED
-#define POINTING_DEVICE_CS_PIN 2 // NOT CONNECTED
 #define HLC_ENCODER_A NO_PIN
 #define HLC_ENCODER_B NO_PIN
 

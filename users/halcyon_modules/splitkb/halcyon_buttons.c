@@ -14,6 +14,8 @@
 
 extern matrix_row_t matrix[MATRIX_ROWS];
 
+void hlc_2switch_led_config_init(uint8_t first_button_col, uint8_t rows_per_hand);
+
 #ifndef BUTTON_PINS
 #    define BUTTON_PINS \
         (const pin_t[]) {}
@@ -49,6 +51,10 @@ void matrix_init_kb(void) {
             g_led_config.matrix_co[row][col] = NO_LED;
         }
     }
+
+#    ifdef HLC_2SWITCH_LED_COUNT
+    hlc_2switch_led_config_init(VIRTUAL_COL_START, ROWS_PER_HAND);
+#    endif
 #endif
 
     matrix_init_user();
