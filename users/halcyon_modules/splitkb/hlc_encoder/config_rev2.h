@@ -6,7 +6,7 @@
 #undef ENCODER_RESOLUTION
 
 #if NUM_ENCODERS == 2
-#    define ENCODER_RESOLUTION 4
+#    define ENCODER_RESOLUTION 2
 #elif NUM_ENCODERS == 4
 #    define ENCODER_RESOLUTIONS {2, 4}
 #elif NUM_ENCODERS == 6
