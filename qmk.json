@@ -163,7 +163,7 @@
         ],
         [
             "splitkb/halcyon/kyria/rev4",
-            "vial_hlc_legacy",
+            "vial_hlc",
             {
                 "HLC_TFT_DISPLAY": "1",
                 "TARGET": "splitkb_halcyon_kyria_rev4_vial_hlc_display"
@@ -171,7 +171,7 @@
         ],
         [
             "splitkb/halcyon/kyria/rev4",
-            "vial_hlc_legacy",
+            "vial_hlc",
             {
                 "HLC_ENCODER": "1",
                 "TARGET": "splitkb_halcyon_kyria_rev4_vial_hlc_encoder"
@@ -179,7 +179,7 @@
         ],
         [
             "splitkb/halcyon/kyria/rev4",
-            "vial_hlc_legacy",
+            "vial_hlc",
             {
                 "HLC_ENCODER_REV2": "1",
                 "TARGET": "splitkb_halcyon_kyria_rev4_vial_hlc_encoder_rev2"
@@ -187,7 +187,7 @@
         ],
         [
             "splitkb/halcyon/kyria/rev4",
-            "vial_hlc_legacy",
+            "vial_hlc",
             {
                 "HLC_CIRQUE_TRACKPAD": "1",
                 "TARGET": "splitkb_halcyon_kyria_rev4_vial_hlc_cirque_trackpad"
@@ -195,7 +195,7 @@
         ],
         [
             "splitkb/halcyon/kyria/rev4",
-            "vial_hlc_legacy",
+            "vial_hlc",
             {
                 "HLC_NONE": "1",
                 "TARGET": "splitkb_halcyon_kyria_rev4_vial_hlc"
@@ -203,7 +203,7 @@
         ],
         [
             "splitkb/halcyon/elora/rev2",
-            "vial_hlc_legacy",
+            "vial_hlc",
             {
                 "HLC_TFT_DISPLAY": "1",
                 "TARGET": "splitkb_halcyon_elora_rev2_vial_hlc_display"
@@ -211,7 +211,7 @@
         ],
         [
             "splitkb/halcyon/elora/rev2",
-            "vial_hlc_legacy",
+            "vial_hlc",
             {
                 "HLC_ENCODER": "1",
                 "TARGET": "splitkb_halcyon_elora_rev2_vial_hlc_encoder"
@@ -219,7 +219,7 @@
         ],
         [
             "splitkb/halcyon/elora/rev2",
-            "vial_hlc_legacy",
+            "vial_hlc",
             {
                 "HLC_ENCODER_REV2": "1",
                 "TARGET": "splitkb_halcyon_elora_rev2_vial_hlc_encoder_rev2"
@@ -227,7 +227,7 @@
         ],
         [
             "splitkb/halcyon/elora/rev2",
-            "vial_hlc_legacy",
+            "vial_hlc",
             {
                 "HLC_CIRQUE_TRACKPAD": "1",
                 "TARGET": "splitkb_halcyon_elora_rev2_vial_hlc_cirque_trackpad"
@@ -235,7 +235,7 @@
         ],
         [
             "splitkb/halcyon/elora/rev2",
-            "vial_hlc_legacy",
+            "vial_hlc",
             {
                 "HLC_NONE": "1",
                 "TARGET": "splitkb_halcyon_elora_rev2_vial_hlc"
@@ -243,7 +243,7 @@
         ],
         [
             "splitkb/halcyon/corne/rev2",
-            "vial_hlc_legacy",
+            "vial_hlc",
             {
                 "HLC_TFT_DISPLAY": "1",
                 "TARGET": "splitkb_halcyon_corne_rev2_vial_hlc_display"
@@ -251,7 +251,7 @@
         ],
         [
             "splitkb/halcyon/corne/rev2",
-            "vial_hlc_legacy",
+            "vial_hlc",
             {
                 "HLC_ENCODER": "1",
                 "TARGET": "splitkb_halcyon_corne_rev2_vial_hlc_encoder"
@@ -259,7 +259,7 @@
         ],
         [
             "splitkb/halcyon/corne/rev2",
-            "vial_hlc_legacy",
+            "vial_hlc",
             {
                 "HLC_ENCODER_REV2": "1",
                 "TARGET": "splitkb_halcyon_corne_rev2_vial_hlc_encoder_rev2"
@@ -267,7 +267,7 @@
         ],
         [
             "splitkb/halcyon/corne/rev2",
-            "vial_hlc_legacy",
+            "vial_hlc",
             {
                 "HLC_CIRQUE_TRACKPAD": "1",
                 "TARGET": "splitkb_halcyon_corne_rev2_vial_hlc_cirque_trackpad"
@@ -275,7 +275,7 @@
         ],
         [
             "splitkb/halcyon/corne/rev2",
-            "vial_hlc_legacy",
+            "vial_hlc",
             {
                 "HLC_NONE": "1",
                 "TARGET": "splitkb_halcyon_corne_rev2_vial_hlc"
@@ -283,7 +283,7 @@
         ],
         [
             "splitkb/halcyon/lily58/rev2",
-            "vial_hlc_legacy",
+            "vial_hlc",
             {
                 "HLC_TFT_DISPLAY": "1",
                 "TARGET": "splitkb_halcyon_lily58_rev2_vial_hlc_display"
@@ -291,7 +291,7 @@
         ],
         [
             "splitkb/halcyon/lily58/rev2",
-            "vial_hlc_legacy",
+            "vial_hlc",
             {
                 "HLC_ENCODER": "1",
                 "TARGET": "splitkb_halcyon_lily58_rev2_vial_hlc_encoder"
@@ -299,7 +299,7 @@
         ],
         [
             "splitkb/halcyon/lily58/rev2",
-            "vial_hlc_legacy",
+            "vial_hlc",
             {
                 "HLC_ENCODER_REV2": "1",
                 "TARGET": "splitkb_halcyon_lily58_rev2_vial_hlc_encoder_rev2"
@@ -307,7 +307,7 @@
         ],
         [
             "splitkb/halcyon/lily58/rev2",
-            "vial_hlc_legacy",
+            "vial_hlc",
             {
                 "HLC_CIRQUE_TRACKPAD": "1",
                 "TARGET": "splitkb_halcyon_lily58_rev2_vial_hlc_cirque_trackpad"
@@ -315,7 +315,7 @@
         ],
         [
             "splitkb/halcyon/lily58/rev2",
-            "vial_hlc_legacy",
+            "vial_hlc",
             {
                 "HLC_NONE": "1",
                 "TARGET": "splitkb_halcyon_lily58_rev2_vial_hlc"
@@ -323,7 +323,7 @@
         ],
         [
             "splitkb/halcyon/ferris/rev1",
-            "vial_hlc_legacy",
+            "vial_hlc",
             {
                 "HLC_TFT_DISPLAY": "1",
                 "TARGET": "splitkb_halcyon_ferris_rev1_vial_hlc_display"
@@ -331,7 +331,7 @@
         ],
         [
             "splitkb/halcyon/ferris/rev1",
-            "vial_hlc_legacy",
+            "vial_hlc",
             {
                 "HLC_ENCODER": "1",
                 "TARGET": "splitkb_halcyon_ferris_rev1_vial_hlc_encoder"
@@ -339,7 +339,7 @@
         ],
         [
             "splitkb/halcyon/ferris/rev1",
-            "vial_hlc_legacy",
+            "vial_hlc",
             {
                 "HLC_ENCODER_REV2": "1",
                 "TARGET": "splitkb_halcyon_ferris_rev1_vial_hlc_encoder_rev2"
@@ -347,7 +347,7 @@
         ],
         [
             "splitkb/halcyon/ferris/rev1",
-            "vial_hlc_legacy",
+            "vial_hlc",
             {
                 "HLC_CIRQUE_TRACKPAD": "1",
                 "TARGET": "splitkb_halcyon_ferris_rev1_vial_hlc_cirque_trackpad"
@@ -355,7 +355,7 @@
         ],
         [
             "splitkb/halcyon/ferris/rev1",
-            "vial_hlc_legacy",
+            "vial_hlc",
             {
                 "HLC_NONE": "1",
                 "TARGET": "splitkb_halcyon_ferris_rev1_vial_hlc"

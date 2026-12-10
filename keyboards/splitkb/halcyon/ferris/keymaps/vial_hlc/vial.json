@@ -6,16 +6,10 @@
     },
     "layouts": {
         "labels": [
-            [
-                "Halcyon module left",
-                "None",
-                "Encoder"
-            ],
-            [
-                "Halcyon module right",
-                "None",
-                "Encoder"
-            ]
+            "Halcyon Button mapping left",
+            "Halcyon Encoder mapping left",
+            "Halcyon Button mapping right",
+            "Halcyon Encoder mapping right"
           ],
         "keymap": [
             [{"x":2},"0,2",{"x":5.75},"4,2"],
@@ -30,13 +24,11 @@
             [{"y":-0.75,"x":1},"2,3",{"x":1},"2,1",{"x":3.75},"6,1",{"x":1},"6,3"],
             [{"y":-0.75,"x":4},"2,0",{"x":1.75},"6,0"],
             [{"y":-0.5},"2,4",{"x":9.75},"6,4"],
-            [{"y":1.75,"d":true},"0,0\n\n\n0,0\n\n\n\n\n\ne",{"d":true},"0,7\n\n\n0,0",{"d":true},"0,1\n\n\n0,0\n\n\n\n\n\ne",{"x":5.75,"d":true},"1,0\n\n\n1,0\n\n\n\n\n\ne",{"d":true},"4,7\n\n\n1,0",{"d":true},"1,1\n\n\n1,0\n\n\n\n\n\ne"],
-            [{"d":true},"0,6\n\n\n0,0",{"d":true},"0,5\n\n\n0,0",{"d":true},"0,8\n\n\n0,0",{"x":5.75,"d":true},"4,6\n\n\n1,0",{"d":true},"4,5\n\n\n1,0",{"d":true},"4,8\n\n\n1,0"],
-            [{"x":1,"d":true},"0,9\n\n\n0,0",{"x":7.75,"d":true},"4,9\n\n\n1,0"],
-            [{"y":0.5},"0,0\n\n\n0,1\n\n\n\n\n\ne",{"d":true},"0,7\n\n\n0,1","0,1\n\n\n0,1\n\n\n\n\n\ne",{"x":5.75},"1,0\n\n\n1,1\n\n\n\n\n\ne",{"d":true},"4,7\n\n\n1,1","1,1\n\n\n1,1\n\n\n\n\n\ne"],
-            [{"d":true},"0,6\n\n\n0,1","0,5\n\n\n0,1",{"d":true},"0,8\n\n\n0,1",{"x":5.75,"d":true},"4,6\n\n\n1,1","4,5\n\n\n1,1",{"d":true},"4,8\n\n\n1,1"],
-            [{"x":1,"d":true},"0,9\n\n\n0,1",{"x":7.75,"d":true},"4,9\n\n\n1,1"],
-            [{"r":15,"y":-9.76,"x":4.67},"3,1"],
+            [{"x":1.25,"d":true},"0,0\n\n\n1,0\n\n\n\n\n\ne",{"d":true},"0,1\n\n\n1,0\n\n\n\n\n\ne",{"x":5.25,"d":true},"1,0\n\n\n3,0\n\n\n\n\n\ne",{"d":true},"1,1\n\n\n3,0\n\n\n\n\n\ne"],
+            [{"x":1.25},"0,0\n\n\n1,1\n\n\n\n\n\ne","0,1\n\n\n1,1\n\n\n\n\n\ne",{"x":5.25},"1,0\n\n\n3,1\n\n\n\n\n\ne","1,1\n\n\n3,1\n\n\n\n\n\ne"],
+            [{"y":-0.5,"d":true},"0,5\n\n\n0,0",{"d":true},"0,6\n\n\n0,0",{"d":true},"0,7\n\n\n0,0",{"d":true},"0,8\n\n\n0,0",{"d":true},"0,9\n\n\n0,0",{"x":1.75,"d":true},"4,9\n\n\n2,0",{"d":true},"4,8\n\n\n2,0",{"d":true},"4,7\n\n\n2,0",{"d":true},"4,6\n\n\n2,0",{"d":true},"4,5\n\n\n2,0"],
+            ["0,5\n\n\n0,1","0,6\n\n\n0,1","0,7\n\n\n0,1","0,8\n\n\n0,1","0,9\n\n\n0,1",{"x":1.75},"4,9\n\n\n2,1","4,8\n\n\n2,1","4,7\n\n\n2,1","4,6\n\n\n2,1","4,5\n\n\n2,1"],
+            [{"r":15,"y":-5.01,"x":4.67},"3,1"],
             [{"r":30,"y":-2.49,"x":6.5},"3,0"],
             [{"r":-30,"y":4.92,"x":2.76},"7,0"],
             [{"r":-15,"y":-2.42,"x":5.75},"7,1"]
